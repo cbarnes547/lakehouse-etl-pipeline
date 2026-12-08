@@ -1,9 +1,5 @@
 # Mini Lakehouse ETL Pipeline (Bronze → Silver → Gold)
 
-Built for: **iCapital, Data Governance, Engineering and Analytics Intern (Summer 2027)**
-
-iCapital's Data Platform team is building a central **Data Lakehouse**. It pulls structured and semi-structured data from internal databases, vendor feeds and REST APIs, and builds data models for Data Science, BI and product teams. This project is a small, working version of that same idea, running on your laptop.
-
 ## What it does
 | Layer | What happens | Output |
 |---|---|---|
